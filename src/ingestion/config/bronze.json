@@ -1,0 +1,26 @@
+
+{
+  "base_path": "/Volumes/severntrent/bronze/raw_data/",
+
+  "sources": {
+    "fact_work": "fact_work/FactWork_*.csv",
+    "fact_shift": "fact_shift/FactShift_*.csv",
+    "fact_shrinkage": "fact_shrinkage/FactShrinkage_*.csv",
+    "dim_people": "dimensions/DimPeople.csv",
+    "dim_county": "dimensions/DimCounty.csv",
+    "dim_cancellation_reason": "dimensions/DimCancellationReason.csv",
+    "dim_shrinkage_type": "dimensions/DimShrinkageType.csv"
+  },
+
+  "target_catalog": "severntrent",
+  "target_schema": "bronze",
+
+  "file_format": "csv",
+  "write_format": "delta",
+  "write_mode": "overwrite",
+
+  "read_options": {
+    "header": "true",
+    "inferSchema": "true"
+  }
+}
